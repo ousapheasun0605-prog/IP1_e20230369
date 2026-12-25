@@ -1,0 +1,161 @@
+[
+  {
+    "id": 1,
+    "title": "Creamy Garlic Pasta",
+    "description": "A rich and creamy pasta with garlic and parmesan cheese.",
+    "imageUrl": "https://placehold.co/600x400?text=Creamy+Garlic+Pasta",
+    "category": "Main Course",
+    "difficulty": "Easy",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 2,
+    "author": "Sarah",
+    "ingredients": [
+      {
+        "id": 1,
+        "name": "Pasta",
+        "quantity": "200g"
+      },
+      {
+        "id": 2,
+        "name": "Garlic",
+        "quantity": "3 cloves"
+      },
+      {
+        "id": 3,
+        "name": "Heavy cream",
+        "quantity": "150ml"
+      },
+      {
+        "id": 4,
+        "name": "Parmesan cheese",
+        "quantity": "50g"
+      }
+    ],
+    "steps": [
+      {
+        "id": 1,
+        "instruction": "Boil the pasta until tender."
+      },
+      {
+        "id": 2,
+        "instruction": "Sauté minced garlic in a pan."
+      },
+      {
+        "id": 3,
+        "instruction": "Add cream and parmesan cheese."
+      },
+      {
+        "id": 4,
+        "instruction": "Mix in the pasta and serve."
+      }
+    ],
+    "createdAt": "2026-12-20"
+  },
+  {
+    "id": 2,
+    "title": "Fluffy Pancakes",
+    "description": "Soft and fluffy pancakes perfect for breakfast.",
+    "imageUrl": "https://placehold.co/600x400?text=Fluffy+Pancakes",
+    "category": "Breakfast",
+    "difficulty": "Easy",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 3,
+    "author": "Michael",
+    "ingredients": [
+      {
+        "id": 1,
+        "name": "Flour",
+        "quantity": "200g"
+      },
+      {
+        "id": 2,
+        "name": "Milk",
+        "quantity": "250ml"
+      },
+      {
+        "id": 3,
+        "name": "Egg",
+        "quantity": "1"
+      },
+      {
+        "id": 4,
+        "name": "Sugar",
+        "quantity": "2 tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "id": 1,
+        "instruction": "Mix the flour and sugar."
+      },
+      {
+        "id": 2,
+        "instruction": "Add milk and egg."
+      },
+      {
+        "id": 3,
+        "instruction": "Whisk until smooth."
+      },
+      {
+        "id": 4,
+        "instruction": "Cook both sides in a pan until golden."
+      }
+    ],
+    "createdAt": "2026-12-21"
+  },
+  {
+    "id": 3,
+    "title": "Chocolate Brownies",
+    "description": "Rich chocolate brownies with a soft and fudgy center.",
+    "imageUrl": "https://placehold.co/600x400?text=Chocolate+Brownies",
+    "category": "Dessert",
+    "difficulty": "Medium",
+    "prepTime": 15,
+    "cookTime": 30,
+    "servings": 8,
+    "author": "Emily",
+    "ingredients": [
+      {
+        "id": 1,
+        "name": "Dark chocolate",
+        "quantity": "200g"
+      },
+      {
+        "id": 2,
+        "name": "Butter",
+        "quantity": "100g"
+      },
+      {
+        "id": 3,
+        "name": "Sugar",
+        "quantity": "150g"
+      },
+      {
+        "id": 4,
+        "name": "Eggs",
+        "quantity": "2"
+      }
+    ],
+    "steps": [
+      {
+        "id": 1,
+        "instruction": "Melt the chocolate and butter."
+      },
+      {
+        "id": 2,
+        "instruction": "Mix in sugar and eggs."
+      },
+      {
+        "id": 3,
+        "instruction": "Pour the mixture into a baking pan."
+      },
+      {
+        "id": 4,
+        "instruction": "Bake until the center is slightly fudgy."
+      }
+    ],
+    "createdAt": "2026-12-22"
+  }
+]
